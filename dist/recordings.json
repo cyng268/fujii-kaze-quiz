@@ -1,0 +1,157 @@
+{
+  "source": "bundled",
+  "localFiles": [
+    {
+      "name": "nan-nan",
+      "url": "./audio/nan-nan.mp3"
+    },
+    {
+      "name": "mo-eh-wa",
+      "url": "./audio/mo-eh-wa.mp3"
+    },
+    {
+      "name": "yasashisa",
+      "url": "./audio/yasashisa.mp3"
+    },
+    {
+      "name": "kiri-ga-naikara",
+      "url": "./audio/kiri-ga-naikara.mp3"
+    },
+    {
+      "name": "tsumi-no-kaori",
+      "url": "./audio/tsumi-no-kaori.mp3"
+    },
+    {
+      "name": "cho-si-noccha-te",
+      "url": "./audio/cho-si-noccha-te.mp3"
+    },
+    {
+      "name": "tokuninai",
+      "url": "./audio/tokuninai.mp3"
+    },
+    {
+      "name": "shinunoga-e-wa",
+      "url": "./audio/shinunoga-e-wa.mp3"
+    },
+    {
+      "name": "kazeyo",
+      "url": "./audio/kazeyo.mp3"
+    },
+    {
+      "name": "sayonara-baby",
+      "url": "./audio/sayonara-baby.mp3"
+    },
+    {
+      "name": "kaerou",
+      "url": "./audio/kaerou.mp3"
+    },
+    {
+      "name": "kirari",
+      "url": "./audio/kirari.mp3"
+    },
+    {
+      "name": "matsuri",
+      "url": "./audio/matsuri.mp3"
+    },
+    {
+      "name": "hedemo-ne-yo",
+      "url": "./audio/hedemo-ne-yo.mp3"
+    },
+    {
+      "name": "yaba",
+      "url": "./audio/yaba.mp3"
+    },
+    {
+      "name": "mo-eh-yo",
+      "url": "./audio/mo-eh-yo.mp3"
+    },
+    {
+      "name": "garden",
+      "url": "./audio/garden.mp3"
+    },
+    {
+      "name": "damn",
+      "url": "./audio/damn.mp3"
+    },
+    {
+      "name": "lonely-rhapsody",
+      "url": "./audio/lonely-rhapsody.mp3"
+    },
+    {
+      "name": "bye-for-now",
+      "url": "./audio/bye-for-now.mp3"
+    },
+    {
+      "name": "seishun-sick",
+      "url": "./audio/seishun-sick.mp3"
+    },
+    {
+      "name": "tabiji",
+      "url": "./audio/tabiji.mp3"
+    },
+    {
+      "name": "grace",
+      "url": "./audio/grace.mp3"
+    },
+    {
+      "name": "feelin-good",
+      "url": "./audio/feelin-good.mp3"
+    },
+    {
+      "name": "workin-hard",
+      "url": "./audio/workin-hard.mp3"
+    },
+    {
+      "name": "its-alright",
+      "url": "./audio/its-alright.mp3"
+    },
+    {
+      "name": "hana",
+      "url": "./audio/hana.mp3"
+    },
+    {
+      "name": "michi-teyu-ku",
+      "url": "./audio/michi-teyu-ku.mp3"
+    },
+    {
+      "name": "masshiro",
+      "url": "./audio/masshiro.mp3"
+    },
+    {
+      "name": "casket-girl",
+      "url": "./audio/casket-girl.mp3"
+    },
+    {
+      "name": "i-need-u-back",
+      "url": "./audio/i-need-u-back.mp3"
+    },
+    {
+      "name": "hachiko",
+      "url": "./audio/hachiko.mp3"
+    },
+    {
+      "name": "love-like-this",
+      "url": "./audio/love-like-this.mp3"
+    },
+    {
+      "name": "prema",
+      "url": "./audio/prema.mp3"
+    },
+    {
+      "name": "it-aint-over",
+      "url": "./audio/it-aint-over.mp3"
+    },
+    {
+      "name": "you",
+      "url": "./audio/you.mp3"
+    },
+    {
+      "name": "okay-goodbye",
+      "url": "./audio/okay-goodbye.mp3"
+    },
+    {
+      "name": "forever-young",
+      "url": "./audio/forever-young.mp3"
+    }
+  ]
+}
